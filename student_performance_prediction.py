@@ -18,9 +18,9 @@ df.info()
 print("\nMissing Values:\n")
 print(df.isnull().sum())
 
-# -------------------------------
+
 # Convert Categorical Data
-# -------------------------------
+
 df["Extracurricular Activities"] = df["Extracurricular Activities"].map({
     "Yes": 1,
     "No": 0
